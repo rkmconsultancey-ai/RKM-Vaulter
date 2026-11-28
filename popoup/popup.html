@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TabVault</title>
+    <link rel="stylesheet" href="popup.css">
+</head>
+
+<body>
+    <main class="container">
+
+        <header class="brand">
+            <div class="logo">▣</div>
+            <div>
+                <h1>TabVault</h1>
+                <p>Smart Tab Archive</p>
+            </div>
+        </header>
+
+        <section class="save-section">
+            <label for="collectionName">
+                Collection title
+            </label>
+
+            <input
+                type="text"
+                id="collectionName"
+                placeholder="e.g. Accounting Research"
+                maxlength="80"
+            >
+
+            <button id="saveAll" class="primary">
+                Save All Open Tabs
+            </button>
+
+            <button id="openDashboard" class="secondary">
+                Open Archive Dashboard
+            </button>
+        </section>
+
+        <div id="status" role="status"></div>
+
+        <footer>
+            🔒 Your collections are stored locally.
+        </footer>
+
+    </main>
+
+    <script src="popup.js"></script>
+</body>
+</html>
