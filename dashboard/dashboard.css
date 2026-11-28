@@ -1,0 +1,328 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f4f6fa;
+    color: #182235;
+    font-family: Arial, sans-serif;
+    line-height: 1.45;
+}
+
+/* HEADER */
+
+.header {
+    background: #ffffff;
+    border-bottom: 1px solid #e2e7ef;
+
+    padding: 20px max(24px, calc((100% - 1120px) / 2));
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.brand {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.logo {
+    width: 44px;
+    height: 44px;
+
+    border-radius: 13px;
+
+    background: #182b4b;
+    color: white;
+
+    display: grid;
+    place-items: center;
+
+    font-size: 24px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 22px;
+}
+
+.brand p {
+    margin: 2px 0 0;
+    color: #778195;
+    font-size: 12px;
+}
+
+/* HEADER BUTTONS */
+
+.header-actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+button,
+.buttonlike {
+    border: 1px solid #d4dbe6;
+
+    background: white;
+    color: #26364e;
+
+    border-radius: 9px;
+
+    padding: 10px 13px;
+
+    font-weight: 700;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+button:hover,
+.buttonlike:hover {
+    background: #edf1f7;
+}
+
+button.primary {
+    background: #244b83;
+    border-color: #244b83;
+    color: white;
+}
+
+button.primary:hover {
+    background: #193b6b;
+}
+
+.buttonlike {
+    display: inline-flex;
+    align-items: center;
+}
+
+/* MAIN */
+
+.container {
+    max-width: 1120px;
+
+    margin: 28px auto;
+    padding: 0 22px;
+}
+
+/* SEARCH */
+
+.toolbar {
+    display: flex;
+    gap: 10px;
+}
+
+.toolbar input {
+    flex: 1;
+}
+
+.toolbar input,
+select,
+dialog input {
+    border: 1px solid #d3dae5;
+    border-radius: 9px;
+
+    padding: 12px;
+
+    background: white;
+    font-size: 14px;
+
+    color: #172033;
+}
+
+/* STATISTICS */
+
+.stats {
+    display: flex;
+    gap: 12px;
+    margin: 18px 0;
+}
+
+.stat-card {
+    background: white;
+
+    border: 1px solid #e3e8ef;
+    border-radius: 12px;
+
+    padding: 13px 18px;
+    min-width: 135px;
+}
+
+.stat-card strong {
+    display: block;
+    font-size: 21px;
+}
+
+.stat-card span {
+    color: #7b8494;
+    font-size: 12px;
+}
+
+/* COLLECTIONS */
+
+.collection {
+    background: white;
+
+    border: 1px solid #e1e6ee;
+    border-radius: 13px;
+
+    margin: 12px 0;
+    overflow: hidden;
+}
+
+.collection-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 12px;
+    padding: 15px 17px;
+}
+
+.collection h2 {
+    font-size: 16px;
+    margin: 0 0 4px;
+}
+
+.meta {
+    font-size: 12px;
+    color: #7a8494;
+}
+
+.actions {
+    display: flex;
+    gap: 7px;
+    flex-wrap: wrap;
+}
+
+.actions button {
+    padding: 7px 9px;
+    font-size: 12px;
+}
+
+/* SAVED TABS */
+
+.tabs {
+    border-top: 1px solid #edf0f4;
+    padding: 5px 17px 12px;
+}
+
+.tabrow {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+
+    padding: 8px 0;
+    border-bottom: 1px solid #f0f2f6;
+
+    min-width: 0;
+}
+
+.tabrow:last-child {
+    border: 0;
+}
+
+.tabrow a {
+    color: #24528d;
+    text-decoration: none;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+
+    flex: 1;
+}
+
+.tabrow a:hover {
+    text-decoration: underline;
+}
+
+.tabrow small {
+    color: #8a93a2;
+
+    max-width: 35%;
+
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+/* EMPTY STATE */
+
+.empty {
+    background: white;
+
+    border: 1px dashed #cbd3df;
+    border-radius: 13px;
+
+    padding: 35px;
+    text-align: center;
+
+    color: #737e90;
+}
+
+/* FOOTER */
+
+.privacy {
+    color: #7c8696;
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+/* RENAME DIALOG */
+
+dialog {
+    border: 0;
+    border-radius: 14px;
+
+    box-shadow: 0 20px 60px #17203333;
+
+    padding: 22px;
+    width: min(420px, calc(100% - 30px));
+}
+
+dialog::backdrop {
+    background: #10182766;
+}
+
+dialog h2 {
+    margin: 0 0 15px;
+}
+
+dialog input {
+    width: 100%;
+}
+
+.dialog-actions {
+    display: flex;
+    justify-content: flex-end;
+
+    gap: 8px;
+    margin-top: 16px;
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .collection-head {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .toolbar {
+        flex-direction: column;
+    }
+
+    .header-actions {
+        width: 100%;
+    }
+
+}
