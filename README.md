@@ -1,13 +1,10 @@
 # RKM Vaulter
 
-[![Release](https://shields.io)](https://github.com)
-[![Manifest V3](https://shields.io)](https://chrome.com)
-[![CSP Compliant](https://shields.io)](#security--architecture)
-[![Author](https://shields.io)](https://github.com)
+[![Release](https://shields.io)](https://github.com/releases/latest) [![Manifest V3](https://shields.io)](https://chrome.com) [![CSP Compliant](https://shields.io)](#security--architecture) [![Author](https://shields.io)](https://github.com)
 
 **Make every tab count.** **RKM Vaulter** is a local-first Chrome extension built by **RKM CONSULTANCE** that replaces the default blank New Tab page with a focused browser launchpad, one-click tab vaulting, session restoration, and a searchable local history vault.
 
-**[Download Latest Release (`RKM-Vaulter.zip` — v1.0.0)](https://github.com)** | **[View Release Notes](https://github.com)**
+**[Download Latest Release (`RKM-Vaulter.zip` — v1.0.0)](https://github.com/releases/latest/download/RKM-Vaulter.zip)** | **[View Release Notes](https://github.com/releases/tag/v1.0.0)**
 
 ---
 
@@ -29,7 +26,7 @@
 
 ## Quick Installation (Chrome Developer Mode)
 
-1. Download **[`RKM-Vaulter.zip`](https://github.com)** from the latest GitHub release and extract it to a permanent folder on your computer.
+1. Download **[`RKM-Vaulter.zip`](https://github.com/releases/latest/download/RKM-Vaulter.zip)** from the latest GitHub release and extract it to a permanent folder on your computer.
 2. Open Google Chrome and navigate to `chrome://extensions/`.
 3. Toggle **Developer mode** ON in the top-right corner.
 4. Click **Load unpacked** and select the extracted `RKM-Vaulter` folder.
