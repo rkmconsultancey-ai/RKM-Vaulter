@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "RKM Vaulter",
+  "version": "2.1.0",
+  "description": "Standalone Chrome history vault with background visit capture, grouped history, synced tabs and session management by RKM CONSULTANCE.",
+  "permissions": [
+    "tabs",
+    "storage",
+    "activeTab",
+    "tabGroups",
+    "bookmarks",
+    "history",
+    "sessions"
+  ],
+  "host_permissions": [
+    "https://rkm-tabvault.hatchable.site/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "RKM Vaulter"
+  },
+  "options_page": "options.html",
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  }
+}
