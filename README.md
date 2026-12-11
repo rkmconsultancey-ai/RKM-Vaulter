@@ -1,4 +1,4 @@
-# RKM Vaulter (v1.0.0)
+# RKM Vaulter
 
 **Local-first browser extension for saving, organizing, searching, and restoring tabs.**
 
