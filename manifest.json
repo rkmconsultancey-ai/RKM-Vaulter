@@ -1,6 +1,3 @@
-cd ~/Mjunior/Projects/RKM-Vaulter
-
-cat << 'EOF' > manifest.json
 {
   "manifest_version": 3,
   "name": "RKM Vaulter",
