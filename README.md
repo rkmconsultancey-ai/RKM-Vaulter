@@ -1,54 +1,54 @@
 # RKM Vaulter
 
-**Local-first browser extension for saving, organizing, searching, and restoring tabs.**
+[![Release](https://shields.io)](https://github.com)
+[![Manifest V3](https://shields.io)](https://chrome.com)
+[![CSP Compliant](https://shields.io)](#security--architecture)
+[![Author](https://shields.io)](https://github.com)
 
-RKM Vaulter replaces Chrome's blank new-tab page with a fast, distraction-free launchpad interface—giving you one-click access to saved tab sessions, browsing history, and workspace collections without cloud dependencies.
+**Make every tab count.** **RKM Vaulter** is a local-first Chrome extension built by **RKM CONSULTANCE** that replaces the default blank New Tab page with a focused browser launchpad, one-click tab vaulting, session restoration, and a searchable local history vault.
 
----
-
-## Features
-
-* **Focused Launchpad (`newtab`):** Clean new-tab hub for quick navigation and workspace orientation.
-* **Quick Popup Vault (`popup`):** Save, group, and restore active browser tabs directly from the toolbar icon.
-* **Session & History Explorer (`history`):** Browse, search, and reopen previously saved sessions and pages.
-* **Custom Preferences (`options`):** Configure extension behavior and local storage settings.
-* **100% Local-First:** Built with Manifest V3 using native browser storage—your tabs and sessions stay private on your device.
+**[Download Latest Release (`RKM-Vaulter.zip` — v1.0.0)](https://github.com)** | **[View All Releases](https://github.com)**
 
 ---
 
-## Project Structure
+## Preview
 
-```text
-RKM-Vaulter/
-├── manifest.json       # Chrome Extension Manifest V3 configuration
-├── background.js       # Service worker for tab & session events
-├── newtab.html/css/js  # Custom New Tab launchpad interface
-├── popup.html/css/js   # Toolbar popup for quick tab vaulting
-├── history.html/css/js # Saved sessions & history view
-├── options.html/js     # Extension settings page
-└── README.md           # Project documentation
-```
+![RKM Vaulter New Tab Launchpad](assets/newtab-preview.png)
 
 ---
 
-## Local Installation (Developer Mode)
+## Core Features
 
-1. Clone this repository:
-   ```bash
-   git clone https://github.com
-   ```
-2. Open Chrome and navigate to `chrome://extensions/`.
+* **Focused New Tab Launchpad (`newtab`):** Unified web search and URL bar, quick-access shortcut chips, and contextual workspace cards to resume active work immediately.
+* **Toolbar Popup Vault (`popup`):** Save active tabs, vault entire browser windows, and restore previous sessions in one click from the Chrome toolbar.
+* **Searchable History Vault (`history`):** Browse, filter, and reopen captured page visits stored locally on your machine.
+* **Granular Extension Settings (`options`):** Configure background visit capture, local retention periods (in days), and optional RKM archive connection keys.
+* **Local-First & CSP Strict:** Built on Chrome Manifest V3 with zero external script injections and full offline reliability.
+
+---
+
+## Quick Installation (Chrome Developer Mode)
+
+1. Download **[`RKM-Vaulter.zip`](https://github.com)** from the latest GitHub release and extract it to a permanent folder on your computer.
+2. Open Google Chrome and navigate to `chrome://extensions/`.
 3. Toggle **Developer mode** ON in the top-right corner.
-4. Click **Load unpacked** and select the `RKM-Vaulter` directory.
+4. Click **Load unpacked** and select the extracted `RKM-Vaulter` folder.
 
 ---
 
-## Version History
+## Security & Architecture
 
-* **`v1.0.0`** — Clean baseline release featuring core New Tab launchpad, toolbar popup, history view, and options page.
+| Module | Files | Responsibility |
+| :--- | :--- | :--- |
+| **Extension Manifest** | `manifest.json` | Manifest V3 configuration, permissions (`bookmarks`, `tabGroups`, `storage`), and strict CSP rules |
+| **Service Worker** | `background.js` | Background lifecycle management and local visit capture |
+| **New Tab Workspace** | `newtab.html`, `newtab.css`, `newtab.js` | Distraction-free launchpad, search bar, and workspace restoration |
+| **Toolbar Vault** | `popup.html`, `popup.css`, `popup.js` | Quick tab/window vaulting and session controls |
+| **History Archive** | `history.html`, `history.css`, `history.js` | Local browsing history viewer and search interface |
+| **Preferences** | `options.html`, `options.js` | Retention settings and optional RKM sync configuration |
 
 ---
 
-## License
+## Author
 
-Developed by **Richard Muhoro** ([RKM CONSULTANCE](https://github.com)).
+Built and maintained by **Richard Muhoro** — **RKM CONSULTANCE** (`@rkmconsultancey-ai`).
