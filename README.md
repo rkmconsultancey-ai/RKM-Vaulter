@@ -1,6 +1,6 @@
 # RKM Vaulter
 
-[![Release](https://img.shields.io/badge/github/v/release/rkmconsultancey-ai/RKM-Vaulter?style=flat-square&color=f59e0b)](https://github.com/rkmconsultancey-ai/RKM-Vaulter/releases/latest) [![Manifest V3](https://img.shields.io/badge/badge/Manifest-V3-2563eb?style=flat-square)](https://https://chrome.com/docs/extensions/mv3/intro/) [![CSP Compliant](https://img.shields.io/badge/badge/CSP-Compliant-10b981?style=flat-square)](#security--architecture) [![Author](https://img.shields.io/badge/badge/RKM-CONSULTANCE-111827?style=flat-square)](https://github.com/rkmconsultancey-ai)
+[![Release](https://img.shields.io/github/v/release/rkmconsultancey-ai/RKM-Vaulter?style=flat-square&color=f59e0b)](https://github.com/rkmconsultancey-ai/RKM-Vaulter/releases/latest) [![Manifest V3](https://img.shields.io/badge/Manifest-V3-2563eb?style=flat-square)](https://https://chrome.com) [![CSP Compliant](https://img.shields.io/badge/CSP-Compliant-10b981?style=flat-square)](#security--architecture) [![Author](https://img.shields.io/badge/RKM-CONSULTANCE-111827?style=flat-square)](https://github.com/rkmconsultancey-ai)
 
 **Make every tab count.** **RKM Vaulter** is a local-first Chrome extension built by **RKM CONSULTANCE** that replaces the default blank New Tab page with a focused browser launchpad, one-click tab vaulting, session restoration, and a searchable local history vault.
 
