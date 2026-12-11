@@ -27,10 +27,4 @@
     "service_worker": "background.js"
   }
 }
-EOF
 
-# 1. Verify valid JSON syntax
-python3 -m json.tool manifest.json > /dev/null && echo "OK: manifest.json is valid JSON"
-
-# 2. Check all HTML files for inline scripts or inline onclick handlers
-grep -rnE "<script[^>]*>[^<]+|on(click|load|change|submit)=" *.html || echo "OK: No inline scripts found!"
