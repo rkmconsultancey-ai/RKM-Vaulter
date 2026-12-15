@@ -4,7 +4,7 @@
 
 **Make every tab count.** **RKM Vaulter** is a local-first Chrome extension built by **RKM CONSULTANCE** that replaces the default blank New Tab page with a focused browser launchpad, one-click tab vaulting, session restoration, and a searchable local history vault.
 
-**[Download Latest Release (`RKM-Vaulter.zip` — v1.0.0)](https://github.com/rkmconsultancey-ai/RKM-Vaulter/releases/latest/download/RKM-Vaulter.zip)** | **[View Release Notes](https://github.com/rkmconsultancey-ai/RKM-Vaulter/releases/tag/v1.0.0)**
+**[Download Latest Release (`RKM-Vaulter.zip` — v1.1.0)](https://github.com/rkmconsultancey-ai/RKM-Vaulter/releases/latest/download/RKM-Vaulter.zip)** | **[View Release Notes](https://github.com/rkmconsultancey-ai/RKM-Vaulter/releases/tag/v1.1.0)**
 
 ---
 
