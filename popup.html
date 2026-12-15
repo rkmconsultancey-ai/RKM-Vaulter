@@ -1,12 +1,57 @@
 <!doctype html>
-<html lang="en"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="popup.css"><title>RKM Vaulter</title></head>
-<body><header><div class="logo">R</div><div><b>RKM VAULTER</b><small>Browser history & tab vault</small></div></header>
-<section class="count"><strong id="count">0</strong><span>web tabs open in this window</span></section>
-<div class="quick"><input id="address" placeholder="Search or enter a URL"><button id="go">Go ↗</button></div>
-<div class="toolbar"><button id="history">History vault</button><button id="saveSync" class="secondary">Save + cloud sync</button></div>
-<div class="toolbar"><button id="save">Save window</button><button id="restore" class="secondary">Restore last session</button></div>
-<div class="toolbar"><button id="saveActive" class="secondary">Save active tab</button><button id="bookmark" class="secondary">Bookmark active</button></div>
-<section class="openTabs"><h3>Current window</h3><div id="tabList">Loading tabs…</div></section>
-<div class="row"><button id="open" class="secondary">Open RKM archive</button><button id="settings" class="secondary">Settings</button></div>
-<p id="status" role="status" aria-live="polite">Ready.</p><script src="popup.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <link rel="stylesheet" href="popup.css">
+  <title>RKM Vaulter</title>
+</head>
+<body>
+  <header>
+    <div class="logo">R</div>
+    <div>
+      <b>RKM VAULTER</b>
+      <small>Browser history &amp; tab vault</small>
+    </div>
+  </header>
+
+  <section class="count">
+    <strong id="count">0</strong>
+    <span>web tabs open in this window</span>
+  </section>
+
+  <div class="quick">
+    <input id="address" placeholder="Search or enter a URL">
+    <button id="go">Go ↗</button>
+  </div>
+
+  <div class="toolbar">
+    <button id="history">History vault</button>
+    <button id="saveSync" class="secondary">Save + cloud sync</button>
+  </div>
+
+  <div class="toolbar">
+    <button id="save">Save window</button>
+    <button id="restore" class="secondary">Restore last session</button>
+  </div>
+
+  <div class="toolbar">
+    <button id="saveActive" class="secondary">Save active tab</button>
+    <button id="bookmark" class="secondary">Bookmark active</button>
+  </div>
+
+  <section class="openTabs">
+    <h3>Current window</h3>
+    <div id="tabList">Loading tabs…</div>
+  </section>
+
+  <div class="row">
+    <button id="open" class="secondary">Open RKM archive</button>
+    <button id="settings" class="secondary">Settings</button>
+  </div>
+
+  <p id="status" role="status" aria-live="polite">Ready.</p>
+
+  <script src="popup.js"></script>
+</body>
+</html>
