@@ -1,0 +1,4 @@
+Project_ID,Project_Name,Phase,Task,Estimated_Kshs,Actual_Kshs,Variance_Kshs,Status
+RKM-PRJ-019,RKM-Vaulter,Phase 1: Scaffolding,FHS Structure & Git Init,7000,7000,0,Completed
+RKM-PRJ-019,RKM-Vaulter,Phase 2: Core Build,Primary Logic & Data Engine,17500,17500,0,Completed
+RKM-PRJ-019,RKM-Vaulter,Phase 3: UI & Audit,Frontend & ODP Audit Spec,10500,10500,0,Completed
