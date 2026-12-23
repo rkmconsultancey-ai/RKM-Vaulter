@@ -1,0 +1,20 @@
+{
+  "name": "rkm-vaulter",
+  "version": "1.0.0",
+  "description": "[![Release](https://img.shields.io/github/v/release/rkmconsultancey-ai/RKM-Vaulter?style=flat-square&color=f59e0b)](https://github.com/rkmconsultancey-ai/RKM-Vaulter/releases/latest) [![Manifest V3](https://img.shields.io/badge/Manifest-V3-2563eb?style=flat-square)](https://https://chrome.com) [![CSP Compliant](https://img.shields.io/badge/CSP-Compliant-10b981?style=flat-square)](#security--architecture) [![Author](https://img.shields.io/badge/RKM-CONSULTANCE-111827?style=flat-square)](https://github.com/rkmconsultancey-ai)",
+  "main": "background.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/rkmconsultancey-ai/RKM-Vaulter.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/rkmconsultancey-ai/RKM-Vaulter/issues"
+  },
+  "homepage": "https://github.com/rkmconsultancey-ai/RKM-Vaulter#readme"
+}

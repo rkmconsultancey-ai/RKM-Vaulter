@@ -1,0 +1,14 @@
+[
+  {
+    "id": "KEY-002",
+    "label": "RKM-SECRET-KEY",
+    "fingerprint": "5e473723d7435339fc507427",
+    "created_eat": "2026-12-23T18:30:37+03:00"
+  },
+  {
+    "id": "KEY-001",
+    "label": "RKM-ETIMS-SIGNING-KEY",
+    "fingerprint": "4115f3ed7016c9d494afd1e0",
+    "created_eat": "2026-12-23T18:30:24+03:00"
+  }
+]
